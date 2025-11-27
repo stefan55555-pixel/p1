@@ -13,5 +13,6 @@ public class bulletScript : MonoBehaviour
     void Update()
     {
         transform.position += bulletspeed * transform.forward * Time.deltaTime;
-    }
+    }//update2
+
 }
